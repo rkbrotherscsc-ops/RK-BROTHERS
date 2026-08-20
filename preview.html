@@ -1,0 +1,2857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RK Brothers | CSC & Online Services</title>
+
+<meta name="description"
+content="RK Brothers CSC & Online Services - PAN, Voter ID, Passport, Food Licence, MSME, Labour Licence, Aadhaar Money Withdrawal, Printing, Xerox and more.">
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font-family:inherit;
+}
+
+
+/* =====================================================
+   VARIABLES
+===================================================== */
+
+:root{
+    --gold:#f5c400;
+    --gold2:#ffd83d;
+    --dark:#050505;
+    --card:#111;
+    --border:#292929;
+    --green:#25D366;
+}
+
+
+/* =====================================================
+   BACKGROUND EFFECT
+===================================================== */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:-2;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(245,196,0,.10),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(245,196,0,.08),
+            transparent 25%
+        );
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:rgba(245,196,0,.05);
+    filter:blur(100px);
+    top:20%;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:-1;
+    pointer-events:none;
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.container{
+    width:min(1150px,92%);
+    margin:auto;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+
+    background:rgba(5,5,5,.88);
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(245,196,0,.35);
+}
+
+.nav{
+    height:75px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-size:27px;
+    font-weight:900;
+    letter-spacing:.5px;
+    color:var(--gold);
+
+    text-shadow:
+        0 0 15px rgba(245,196,0,.35);
+}
+
+.logo span{
+    color:white;
+}
+
+.nav-links{
+    display:flex;
+    gap:28px;
+}
+
+.nav-links a{
+    color:#ddd;
+    font-weight:700;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    bottom:-8px;
+    left:0;
+    width:0;
+    height:2px;
+    background:var(--gold);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.mobile-menu{
+    display:none;
+
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--gold);
+
+    font-size:24px;
+    padding:7px 13px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+    min-height:700px;
+
+    display:flex;
+    align-items:center;
+
+    position:relative;
+    overflow:hidden;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(245,196,0,.20),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #080808,
+            #14120a,
+            #050505
+        );
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:60px;
+    align-items:center;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    background:rgba(245,196,0,.12);
+    border:1px solid rgba(245,196,0,.5);
+
+    color:var(--gold);
+
+    padding:9px 15px;
+    border-radius:30px;
+
+    font-size:13px;
+    font-weight:900;
+
+    margin-bottom:20px;
+
+    animation:fadeUp .8s ease;
+}
+
+.badge::before{
+    content:"●";
+    font-size:9px;
+    animation:pulse 1.5s infinite;
+}
+
+.hero h1{
+    font-size:clamp(42px,6vw,75px);
+    line-height:1.02;
+    margin-bottom:22px;
+
+    animation:fadeUp 1s ease;
+}
+
+.gold{
+    color:var(--gold);
+
+    text-shadow:
+        0 0 25px rgba(245,196,0,.2);
+}
+
+.hero-text{
+    color:#bbb;
+    font-size:19px;
+    max-width:650px;
+
+    animation:fadeUp 1.2s ease;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+
+    margin-top:30px;
+
+    animation:fadeUp 1.4s ease;
+}
+
+.btn{
+    padding:14px 22px;
+    border-radius:10px;
+
+    font-weight:900;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-gold{
+    background:linear-gradient(
+        135deg,
+        var(--gold),
+        var(--gold2)
+    );
+
+    color:#080808;
+
+    box-shadow:
+        0 10px 30px rgba(245,196,0,.2);
+}
+
+.btn-outline{
+    border:1px solid var(--gold);
+    color:var(--gold);
+}
+
+.btn-outline:hover{
+    background:rgba(245,196,0,.1);
+}
+
+
+/* =====================================================
+   HERO CARD
+===================================================== */
+
+.hero-card{
+    height:390px;
+
+    border-radius:30px;
+
+    border:1px solid rgba(245,196,0,.5);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(245,196,0,.18),
+            rgba(255,255,255,.02)
+        );
+
+    backdrop-filter:blur(15px);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+    overflow:hidden;
+
+    box-shadow:
+        0 0 70px rgba(245,196,0,.08);
+
+    animation:float 5s ease-in-out infinite;
+}
+
+.hero-card::before{
+    content:"";
+    position:absolute;
+
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(245,196,0,.25);
+
+    animation:spin 15s linear infinite;
+}
+
+.hero-card::after{
+    content:"";
+    position:absolute;
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(245,196,0,.08);
+
+    filter:blur(25px);
+}
+
+.hero-logo{
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+}
+
+.hero-rk{
+    font-size:120px;
+    font-weight:1000;
+
+    color:var(--gold);
+
+    line-height:.9;
+
+    text-shadow:
+        0 8px 35px #000,
+        0 0 30px rgba(245,196,0,.25);
+}
+
+.hero-brand{
+    font-size:25px;
+    font-weight:900;
+    margin-top:15px;
+}
+
+.hero-sub{
+    color:#aaa;
+    margin-top:6px;
+    font-weight:700;
+}
+
+
+/* =====================================================
+   TRUST BAR
+===================================================== */
+
+.trust{
+    background:#0d0d0d;
+    border-top:1px solid #222;
+    border-bottom:1px solid #222;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.trust-item{
+    padding:25px 15px;
+    text-align:center;
+    border-right:1px solid #222;
+}
+
+.trust-item:last-child{
+    border-right:0;
+}
+
+.trust-icon{
+    font-size:28px;
+    margin-bottom:7px;
+}
+
+.trust-title{
+    font-weight:900;
+}
+
+.trust-text{
+    color:#888;
+    font-size:13px;
+}
+
+
+/* =====================================================
+   SECTION
+===================================================== */
+
+section{
+    padding:80px 0;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-heading h2{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.section-heading span{
+    color:var(--gold);
+}
+
+.section-heading p{
+    color:#888;
+}
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+.search-box{
+    max-width:700px;
+    margin:0 auto 35px;
+    position:relative;
+}
+
+.search-box input{
+    width:100%;
+
+    padding:17px 55px 17px 20px;
+
+    background:#111;
+    border:1px solid #333;
+
+    color:white;
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+.search-box input:focus{
+    border-color:var(--gold);
+
+    box-shadow:
+        0 0 20px rgba(245,196,0,.08);
+}
+
+.search-icon{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+
+    color:var(--gold);
+    font-size:20px;
+}
+
+
+/* =====================================================
+   POPULAR SERVICES
+===================================================== */
+
+.popular{
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+
+.popular button{
+    background:#111;
+    border:1px solid #333;
+    color:#bbb;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.popular button:hover{
+    border-color:var(--gold);
+    color:var(--gold);
+}
+
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:17px;
+}
+
+.service-card{
+    background:
+        linear-gradient(
+            145deg,
+            #151515,
+            #0d0d0d
+        );
+
+    border:1px solid #282828;
+
+    border-radius:16px;
+
+    padding:22px;
+
+    cursor:pointer;
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.35s;
+}
+
+.service-card::before{
+    content:"";
+
+    position:absolute;
+
+    width:100px;
+    height:100px;
+
+    background:rgba(245,196,0,.08);
+
+    border-radius:50%;
+
+    right:-45px;
+    top:-45px;
+
+    transition:.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-7px);
+
+    border-color:var(--gold);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.5);
+}
+
+.service-card:hover::before{
+    transform:scale(2);
+}
+
+.service-icon{
+    font-size:31px;
+    margin-bottom:13px;
+}
+
+.service-name{
+    font-size:18px;
+    font-weight:900;
+}
+
+.service-description{
+    color:#888;
+    font-size:13px;
+    margin-top:5px;
+}
+
+.service-arrow{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+
+    color:var(--gold);
+    font-size:22px;
+}
+
+
+/* =====================================================
+   FEATURED CARDS
+===================================================== */
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.feature-card{
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid #292929;
+
+    background:
+        linear-gradient(
+            135deg,
+            #151515,
+            #0b0b0b
+        );
+
+    position:relative;
+    overflow:hidden;
+}
+
+.feature-card.gold-feature{
+    border-color:rgba(245,196,0,.45);
+}
+
+.feature-card h3{
+    color:var(--gold);
+    font-size:25px;
+    margin-bottom:12px;
+}
+
+.feature-card p{
+    color:#aaa;
+}
+
+.feature-list{
+    margin-top:18px;
+    list-style:none;
+}
+
+.feature-list li{
+    padding:8px 0;
+    color:#ddd;
+}
+
+.feature-list li::before{
+    content:"✓";
+    color:var(--gold);
+    font-weight:bold;
+    margin-right:10px;
+}
+
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+.about{
+    background:#0b0b0b;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.about-card{
+    background:#111;
+    border:1px solid #282828;
+    border-radius:18px;
+    padding:30px;
+}
+
+.about-card h3{
+    color:var(--gold);
+    margin-bottom:12px;
+}
+
+.about-card p{
+    color:#aaa;
+}
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact{
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(245,196,0,.08),
+            transparent 50%
+        );
+}
+
+.contact-box{
+    max-width:900px;
+    margin:auto;
+
+    background:#101010;
+
+    border:1px solid #292929;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+}
+
+.contact-box h2{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.contact-box h2 span{
+    color:var(--gold);
+}
+
+.address{
+    color:#aaa;
+    max-width:650px;
+    margin:12px auto 25px;
+}
+
+.contact-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+
+    margin-bottom:25px;
+}
+
+.contact-item{
+    background:#171717;
+    border:1px solid #333;
+
+    padding:12px 17px;
+
+    border-radius:10px;
+}
+
+.contact-item a{
+    color:var(--gold);
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal{
+    display:none;
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.88);
+
+    z-index:2000;
+
+    padding:20px;
+
+    align-items:center;
+    justify-content:center;
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-box{
+    width:min(720px,100%);
+    max-height:90vh;
+
+    overflow:auto;
+
+    background:
+        linear-gradient(
+            145deg,
+            #171717,
+            #0d0d0d
+        );
+
+    border:1px solid rgba(245,196,0,.6);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    position:relative;
+
+    box-shadow:
+        0 30px 100px #000;
+
+    animation:modalIn .3s ease;
+}
+
+.modal-close{
+    position:absolute;
+
+    right:15px;
+    top:15px;
+
+    width:40px;
+    height:40px;
+
+    border:0;
+
+    border-radius:50%;
+
+    background:var(--gold);
+    color:#111;
+
+    font-size:25px;
+    font-weight:900;
+
+    cursor:pointer;
+}
+
+.modal-title{
+    color:var(--gold);
+    font-size:30px;
+    margin-right:50px;
+    margin-bottom:8px;
+}
+
+.modal-subtitle{
+    color:#888;
+    margin-bottom:20px;
+}
+
+.option-list{
+    display:grid;
+    gap:10px;
+}
+
+.option-btn{
+    width:100%;
+
+    background:#171717;
+
+    border:1px solid #333;
+
+    color:#fff;
+
+    padding:16px;
+
+    border-radius:11px;
+
+    text-align:left;
+
+    cursor:pointer;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    transition:.25s;
+}
+
+.option-btn:hover{
+    border-color:var(--gold);
+    background:#202020;
+    transform:translateX(4px);
+}
+
+.option-arrow{
+    color:var(--gold);
+    font-size:24px;
+}
+
+.selected-box{
+    margin-top:20px;
+}
+
+.selected{
+    background:#1d1909;
+    border:1px solid #756000;
+
+    border-radius:12px;
+
+    padding:16px;
+
+    margin-bottom:12px;
+}
+
+.selected b{
+    color:var(--gold);
+}
+
+.special-info{
+    background:#111;
+    border:1px solid #333;
+
+    padding:18px;
+
+    border-radius:13px;
+
+    margin-bottom:13px;
+}
+
+.special-info h4{
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.special-info ul{
+    list-style:none;
+}
+
+.special-info li{
+    padding:5px 0;
+    color:#ddd;
+}
+
+.special-info li::before{
+    content:"✓";
+    color:var(--green);
+    font-weight:bold;
+    margin-right:8px;
+}
+
+.small-note{
+    color:#777;
+    font-size:11px;
+    margin-top:8px;
+}
+
+.whatsapp-btn{
+    display:flex;
+    width:100%;
+
+    background:var(--green);
+    color:white;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    justify-content:center;
+
+    font-weight:900;
+}
+
+
+/* =====================================================
+   FLOATING BUTTONS
+===================================================== */
+
+.floating{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    z-index:1000;
+
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.float-btn{
+    width:52px;
+    height:52px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:22px;
+
+    box-shadow:0 8px 25px #000;
+
+    transition:.3s;
+}
+
+.float-btn:hover{
+    transform:scale(1.1);
+}
+
+.float-whatsapp{
+    background:var(--green);
+}
+
+.float-call{
+    background:var(--gold);
+    color:#111;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+    padding:25px 15px;
+
+    text-align:center;
+
+    color:#777;
+
+    border-top:1px solid #222;
+
+    font-size:13px;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:.3;
+    }
+
+}
+
+@keyframes modalIn{
+
+    from{
+        opacity:0;
+        transform:scale(.92);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:850px){
+
+    .hero{
+        min-height:auto;
+        padding:70px 0;
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-card{
+        height:300px;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .services{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .features,
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:block;
+    }
+
+    .nav-links.active{
+        display:flex;
+
+        position:absolute;
+
+        left:0;
+        right:0;
+        top:75px;
+
+        background:#090909;
+
+        padding:20px;
+
+        flex-direction:column;
+
+        border-bottom:1px solid var(--gold);
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .services{
+        grid-template-columns:1fr;
+    }
+
+    .section-heading h2{
+        font-size:32px;
+    }
+
+    .contact-box{
+        padding:25px 18px;
+    }
+
+    .contact-box h2{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:450px){
+
+    .trust-grid{
+        grid-template-columns:1fr;
+    }
+
+    .trust-item{
+        border-right:0;
+        border-bottom:1px solid #222;
+    }
+
+    .hero-rk{
+        font-size:90px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .floating{
+        right:12px;
+        bottom:12px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+<div class="container nav">
+
+    <div class="logo">
+        RK <span>BROTHERS</span>
+    </div>
+
+    <button
+        class="mobile-menu"
+        onclick="toggleMenu()">
+
+        ☰
+
+    </button>
+
+    <nav
+        class="nav-links"
+        id="navLinks">
+
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    class="hero"
+    id="home">
+
+<div class="container hero-grid">
+
+
+<div>
+
+    <div class="badge">
+        RK BROTHERS • CSC & ONLINE SERVICES
+    </div>
+
+    <h1>
+        Your Complete
+        <span class="gold">
+            Digital Service
+        </span>
+        Center
+    </h1>
+
+    <p class="hero-text">
+
+        Government Applications,
+        Digital Services, Financial Services
+        and Professional Printing —
+        everything available at one place.
+
+    </p>
+
+
+    <div class="hero-buttons">
+
+        <a
+            href="#services"
+            class="btn btn-gold">
+
+            🚀 Explore Services
+
+        </a>
+
+        <a
+            href="https://wa.me/918639920626?text=Hello%20RK%20Brothers%2C%20I%20need%20information%20about%20your%20services."
+            target="_blank"
+            class="btn btn-outline">
+
+            💬 WhatsApp Us
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<div class="hero-card">
+
+    <div class="hero-logo">
+
+        <div class="hero-rk">
+            RK
+        </div>
+
+        <div class="hero-brand">
+            RK BROTHERS
+        </div>
+
+        <div class="hero-sub">
+            CSC & ONLINE SERVICE
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TRUST
+===================================================== -->
+
+<section class="trust">
+
+<div class="container trust-grid">
+
+    <div class="trust-item">
+
+        <div class="trust-icon">
+            ⚡
+        </div>
+
+        <div class="trust-title">
+            Fast Service
+        </div>
+
+        <div class="trust-text">
+            Quick & convenient
+        </div>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="trust-icon">
+            🔒
+        </div>
+
+        <div class="trust-title">
+            Secure Process
+        </div>
+
+        <div class="trust-text">
+            Customer focused
+        </div>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="trust-icon">
+            💬
+        </div>
+
+        <div class="trust-title">
+            WhatsApp Support
+        </div>
+
+        <div class="trust-text">
+            Easy communication
+        </div>
+
+    </div>
+
+
+    <div class="trust-item">
+
+        <div class="trust-icon">
+            🖨️
+        </div>
+
+        <div class="trust-title">
+            Professional Printing
+        </div>
+
+        <div class="trust-text">
+            A4 to A0
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section id="services">
+
+<div class="container">
+
+
+<div class="section-heading">
+
+    <h2>
+        Our
+        <span>Services</span>
+    </h2>
+
+    <p>
+        Select a service and choose exactly what you need.
+    </p>
+
+</div>
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+    <input
+        type="text"
+        id="serviceSearch"
+        placeholder="🔍 Search service...">
+
+    <div class="search-icon">
+        ⌕
+    </div>
+
+</div>
+
+
+<!-- POPULAR -->
+
+<div class="popular">
+
+    <button onclick="searchService('PAN')">
+        PAN
+    </button>
+
+    <button onclick="searchService('Food')">
+        Food Licence
+    </button>
+
+    <button onclick="searchService('Aadhaar')">
+        Aadhaar
+    </button>
+
+    <button onclick="searchService('Passport')">
+        Passport
+    </button>
+
+    <button onclick="searchService('Printing')">
+        Printing
+    </button>
+
+</div>
+
+
+<div
+    class="services"
+    id="servicesGrid">
+
+
+<!-- SERVICE CARDS -->
+
+<div
+    class="service-card"
+    data-search="voter voter id election"
+    onclick="openService(0)">
+
+    <div class="service-icon">🗳️</div>
+
+    <div class="service-name">
+        Voter ID Services
+    </div>
+
+    <div class="service-description">
+        New, Correction, Address & Download
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="pan pan card minor major correction"
+    onclick="openService(1)">
+
+    <div class="service-icon">🪪</div>
+
+    <div class="service-name">
+        PAN Card Services
+    </div>
+
+    <div class="service-description">
+        Minor, Major, New & Correction
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="passport renewal new passport"
+    onclick="openService(2)">
+
+    <div class="service-icon">🌐</div>
+
+    <div class="service-name">
+        Passport Services
+    </div>
+
+    <div class="service-description">
+        New Passport & Renewal
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="msme udyam business registration"
+    onclick="openService(3)">
+
+    <div class="service-icon">🏢</div>
+
+    <div class="service-name">
+        MSME Registration
+    </div>
+
+    <div class="service-description">
+        Udyam Registration & Certificate
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="labour licence license business"
+    onclick="openService(4)">
+
+    <div class="service-icon">👷</div>
+
+    <div class="service-name">
+        Labour Licence
+    </div>
+
+    <div class="service-description">
+        New & Renewal
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="food licence food license fssai"
+    onclick="openService(5)">
+
+    <div class="service-icon">🍴</div>
+
+    <div class="service-name">
+        Food Licence
+    </div>
+
+    <div class="service-description">
+        1 Year to 5 Years
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="money transfer aadhaar withdrawal cash"
+    onclick="openService(6)">
+
+    <div class="service-icon">💳</div>
+
+    <div class="service-name">
+        Money Transfer
+    </div>
+
+    <div class="service-description">
+        Transfer & Aadhaar Money Withdrawal
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="jumbo xerox a4 a3 a2 a1 a0"
+    onclick="openService(7)">
+
+    <div class="service-icon">🖨️</div>
+
+    <div class="service-name">
+        Jumbo Xerox
+    </div>
+
+    <div class="service-description">
+        A4, A3, A2, A1 & A0
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="ghmc municipal building plan"
+    onclick="openService(8)">
+
+    <div class="service-icon">🏗️</div>
+
+    <div class="service-name">
+        GHMC / Municipal Plans
+    </div>
+
+    <div class="service-description">
+        Building & Municipal Plan Printing
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="blueprint printing plan"
+    onclick="openService(9)">
+
+    <div class="service-icon">📐</div>
+
+    <div class="service-name">
+        Blueprint Printing
+    </div>
+
+    <div class="service-description">
+        Black & White / Colour
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="cloth plan printing engineering"
+    onclick="openService(10)">
+
+    <div class="service-icon">📜</div>
+
+    <div class="service-name">
+        Cloth Plan Printing
+    </div>
+
+    <div class="service-description">
+        Large Plan Printing
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="black white printing document project"
+    onclick="openService(11)">
+
+    <div class="service-icon">📄</div>
+
+    <div class="service-name">
+        Black & White Printing
+    </div>
+
+    <div class="service-description">
+        Documents & Projects
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="colour color printing photo project"
+    onclick="openService(12)">
+
+    <div class="service-icon">🌈</div>
+
+    <div class="service-name">
+        Colour Printing
+    </div>
+
+    <div class="service-description">
+        Documents, Photos & Projects
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="pvc card aadhaar pan voter student id"
+    onclick="openService(13)">
+
+    <div class="service-icon">💳</div>
+
+    <div class="service-name">
+        PVC Card Printing
+    </div>
+
+    <div class="service-description">
+        Aadhaar, PAN, Voter & Student ID
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="epass scholarship application"
+    onclick="openService(14)">
+
+    <div class="service-icon">🎓</div>
+
+    <div class="service-name">
+        ePass Applications
+    </div>
+
+    <div class="service-description">
+        New & Renewal
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="scan document pdf photocopy print"
+    onclick="openService(15)">
+
+    <div class="service-icon">📑</div>
+
+    <div class="service-name">
+        Document Scan & Print
+    </div>
+
+    <div class="service-description">
+        Scan, PDF, Print & Photocopy
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+<div
+    class="service-card"
+    data-search="book binding spiral thermal"
+    onclick="openService(16)">
+
+    <div class="service-icon">📚</div>
+
+    <div class="service-name">
+        Book Binding
+    </div>
+
+    <div class="service-description">
+        Spiral & Thermal Binding
+    </div>
+
+    <div class="service-arrow">→</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SPECIAL FEATURES
+===================================================== -->
+
+<section>
+
+<div class="container">
+
+
+<div class="section-heading">
+
+    <h2>
+        Featured
+        <span>Services</span>
+    </h2>
+
+    <p>
+        Special services available at RK Brothers
+    </p>
+
+</div>
+
+
+<div class="features">
+
+
+<div class="feature-card gold-feature">
+
+    <h3>
+        🍴 Food Licence
+    </h3>
+
+    <p>
+        Choose the required licence period
+        and continue your enquiry through WhatsApp.
+    </p>
+
+    <ul class="feature-list">
+
+        <li>Food Licence – 1 Year</li>
+        <li>Food Licence – 2 Years</li>
+        <li>Food Licence – 3 Years</li>
+        <li>Food Licence – 4 Years</li>
+        <li>Food Licence – 5 Years</li>
+
+    </ul>
+
+    <br>
+
+    <button
+        class="btn btn-gold"
+        onclick="openService(5)">
+
+        🍴 Select Food Licence
+
+    </button>
+
+</div>
+
+
+
+<div class="feature-card">
+
+    <h3>
+        💳 Aadhaar Money Withdrawal
+    </h3>
+
+    <p>
+        Aadhaar-enabled withdrawal service
+        through the applicable authorized service.
+    </p>
+
+    <ul class="feature-list">
+
+        <li>Daily limit information: ₹10,000</li>
+
+        <li>Above ₹5,000: OTP requirement as applicable</li>
+
+        <li>Biometric / fingerprint authentication as applicable</li>
+
+        <li>WhatsApp enquiry available</li>
+
+    </ul>
+
+    <br>
+
+    <button
+        class="btn btn-outline"
+        onclick="openService(6)">
+
+        💳 Select Withdrawal
+
+    </button>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section
+    class="about"
+    id="about">
+
+<div class="container">
+
+
+<div class="section-heading">
+
+    <h2>
+        Why
+        <span>RK Brothers?</span>
+    </h2>
+
+</div>
+
+
+<div class="about-grid">
+
+
+<div class="about-card">
+
+    <h3>
+        ⚡ Fast & Convenient
+    </h3>
+
+    <p>
+        We provide multiple digital,
+        government application and printing
+        services at one convenient location.
+    </p>
+
+</div>
+
+
+<div class="about-card">
+
+    <h3>
+        🖨️ Professional Printing
+    </h3>
+
+    <p>
+        From regular documents to
+        large-format A0 printing,
+        plan printing and binding.
+    </p>
+
+</div>
+
+
+<div class="about-card">
+
+    <h3>
+        💬 WhatsApp Support
+    </h3>
+
+    <p>
+        Select your exact service and
+        directly send your enquiry to
+        RK Brothers through WhatsApp.
+    </p>
+
+</div>
+
+
+<div class="about-card">
+
+    <h3>
+        ⭐ One Stop Service Center
+    </h3>
+
+    <p>
+        CSC, online applications,
+        financial services, licences and
+        professional printing under one roof.
+    </p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    class="contact"
+    id="contact">
+
+<div class="container">
+
+
+<div class="contact-box">
+
+    <h2>
+        Visit
+        <span>RK Brothers</span>
+    </h2>
+
+    <p class="address">
+
+        Near Bus Stand, Beside SK Mart,
+        Ibrahimpatnam,
+        Telangana - 501506
+
+    </p>
+
+
+    <div class="contact-list">
+
+        <div class="contact-item">
+
+            📧
+
+            <a href="mailto:rkbrotherscsc@gmail.com">
+
+                rkbrotherscsc@gmail.com
+
+            </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            📞
+
+            <a href="tel:8639920626">
+
+                8639920626
+
+            </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            📞
+
+            <a href="tel:7671913793">
+
+                7671913793
+
+            </a>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            📞
+
+            <a href="tel:8074189921">
+
+                8074189921
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-buttons"
+         style="justify-content:center;">
+
+        <a
+            class="btn btn-gold"
+            href="https://www.google.com/maps/search/?api=1&query=RK+Brothers+Ibrahimpatnam+Telangana+501506"
+            target="_blank">
+
+            📍 Open Location
+
+        </a>
+
+
+        <a
+            class="btn btn-outline"
+            href="https://maps.app.goo.gl/KfMJTPdoxziKzimCA"
+            target="_blank">
+
+            💬 WhatsApp Chat
+
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MODAL
+===================================================== -->
+
+<div
+    class="modal"
+    id="serviceModal"
+    onclick="outsideClose(event)">
+
+<div
+    class="modal-box"
+    onclick="event.stopPropagation()">
+
+
+<button
+    class="modal-close"
+    onclick="closeModal()">
+
+    ×
+
+</button>
+
+
+<h2
+    class="modal-title"
+    id="modalTitle">
+
+</h2>
+
+
+<p class="modal-subtitle">
+
+    Select the exact service you need:
+
+</p>
+
+
+<div
+    class="option-list"
+    id="optionList">
+
+</div>
+
+
+<div
+    class="selected-box"
+    id="selectedBox">
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     FLOATING BUTTONS
+===================================================== -->
+
+<div class="floating">
+
+<a
+    class="float-btn float-whatsapp"
+    href="https://wa.me/918639920626?text=Hello%20RK%20Brothers%2C%20I%20need%20information%20about%20your%20services."
+    target="_blank"
+    title="WhatsApp">
+
+    💬
+
+</a>
+
+
+<a
+    class="float-btn float-call"
+    href="tel:8639920626"
+    title="Call">
+
+    📞
+
+</a>
+
+</div>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+© 2026 RK Brothers CSC & Online Services
+<br>
+Service is our passion • Satisfaction is our goal
+
+</footer>
+
+
+
+<script>
+
+/* =====================================================
+   SERVICE DATA
+===================================================== */
+
+const services = [
+
+[
+    "Voter ID Services",
+    [
+        "New Voter ID Application",
+        "Voter ID Correction",
+        "Address Change",
+        "Voter ID Download"
+    ]
+],
+
+[
+    "PAN Card Services",
+    [
+        "Minor PAN Card",
+        "Major PAN Card",
+        "PAN Card Correction",
+        "New PAN Card Application"
+    ]
+],
+
+[
+    "Passport Services",
+    [
+        "New Passport Application",
+        "Passport Renewal",
+        "Passport Appointment Assistance"
+    ]
+],
+
+[
+    "MSME Registration",
+    [
+        "New MSME / Udyam Registration",
+        "MSME Certificate Download",
+        "MSME Correction"
+    ]
+],
+
+[
+    "Labour Licence",
+    [
+        "New Labour Licence",
+        "Labour Licence Renewal",
+        "Business Purpose Labour Licence"
+    ]
+],
+
+[
+    "Food Licence",
+    [
+        "Food Licence - 1 Year",
+        "Food Licence - 2 Years",
+        "Food Licence - 3 Years",
+        "Food Licence - 4 Years",
+        "Food Licence - 5 Years"
+    ]
+],
+
+[
+    "Money Transfer",
+    [
+        "Money Transfer",
+        "Aadhaar Money Withdrawal",
+        "Cash Withdrawal",
+        "Transaction Assistance"
+    ]
+],
+
+[
+    "Jumbo Xerox",
+    [
+        "A4 Jumbo Xerox",
+        "A3 Jumbo Xerox",
+        "A2 Jumbo Xerox",
+        "A1 Jumbo Xerox",
+        "A0 Jumbo Xerox"
+    ]
+],
+
+[
+    "GHMC / Municipal Plans",
+    [
+        "GHMC Plan Printing",
+        "Municipal Plan Printing",
+        "Building Plan Print"
+    ]
+],
+
+[
+    "Blueprint Printing",
+    [
+        "Black & White Blueprint",
+        "Colour Blueprint",
+        "A4-A0 Blueprint Printing"
+    ]
+],
+
+[
+    "Cloth Plan Printing",
+    [
+        "Municipal Plan Cloth Printing",
+        "Engineering Plan Cloth Printing",
+        "Large Plan Cloth Printing"
+    ]
+],
+
+[
+    "Black & White Printing",
+    [
+        "Document Printing",
+        "Project Printing",
+        "Plan Printing"
+    ]
+],
+
+[
+    "Colour Printing",
+    [
+        "Colour Document Printing",
+        "Project Printing",
+        "Photo / Document Printing"
+    ]
+],
+
+[
+    "PVC Card Printing",
+    [
+        "PVC ID Card",
+        "Aadhaar Card",
+        "PAN Card",
+        "Voter ID Card",
+        "Student ID Card Printing"
+    ]
+],
+
+[
+    "ePass Applications",
+    [
+        "ePass New Application",
+        "ePass Renewal",
+        "ePass Application Assistance"
+    ]
+],
+
+[
+    "Document Scan & Print",
+    [
+        "Document Scanning",
+        "Scan to PDF",
+        "Print & Scan",
+        "Photocopy"
+    ]
+],
+
+[
+    "Book Binding",
+    [
+        "Spiral Binding",
+        "Thermal Binding"
+    ]
+]
+
+];
+
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
+const whatsappNumber =
+    "918639920626";
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+function toggleMenu(){
+
+    document
+        .getElementById("navLinks")
+        .classList.toggle("active");
+
+}
+
+
+/* Close menu after clicking */
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(link=>{
+
+    link.addEventListener("click",()=>{
+
+        document
+            .getElementById("navLinks")
+            .classList.remove("active");
+
+    });
+
+});
+
+
+/* =====================================================
+   OPEN SERVICE
+===================================================== */
+
+function openService(index){
+
+    const service =
+        services[index];
+
+    if(!service) return;
+
+
+    document
+        .getElementById("modalTitle")
+        .textContent =
+        service[0];
+
+
+    const list =
+        document.getElementById("optionList");
+
+
+    document
+        .getElementById("selectedBox")
+        .innerHTML="";
+
+
+    list.innerHTML =
+        service[1]
+        .map((option,i)=>`
+
+            <button
+                class="option-btn"
+                onclick="selectOption(${index},${i})">
+
+                <span>
+                    ${escapeHTML(option)}
+                </span>
+
+                <span class="option-arrow">
+                    →
+                </span>
+
+            </button>
+
+        `)
+        .join("");
+
+
+    document
+        .getElementById("serviceModal")
+        .classList.add("show");
+
+
+    document.body.style.overflow="hidden";
+
+}
+
+
+/* =====================================================
+   SELECT OPTION
+===================================================== */
+
+function selectOption(serviceIndex,optionIndex){
+
+    const service =
+        services[serviceIndex][0];
+
+    const option =
+        services[serviceIndex][1][optionIndex];
+
+
+    let message =
+        `Hello RK Brothers, I want ${option} under ${service}. Please provide details.`;
+
+
+    let special="";
+
+
+    /* FOOD LICENCE */
+
+    if(service==="Food Licence"){
+
+        special=`
+
+        <div class="special-info">
+
+            <h4>
+                🍴 Food Licence Selected
+            </h4>
+
+            <ul>
+
+                <li>
+                    Selected:
+                    ${escapeHTML(option)}
+                </li>
+
+                <li>
+                    WhatsApp assistance available
+                </li>
+
+                <li>
+                    Application requirements will be explained
+                </li>
+
+            </ul>
+
+        </div>
+
+        `;
+
+    }
+
+
+    /* AADHAAR WITHDRAWAL */
+
+    if(option==="Aadhaar Money Withdrawal"){
+
+        message =
+        `Hello RK Brothers, I want Aadhaar Money Withdrawal service. Please provide details about the withdrawal process and applicable authentication requirements.`;
+
+        special=`
+
+        <div class="special-info">
+
+            <h4>
+                💳 Aadhaar Money Withdrawal
+            </h4>
+
+            <ul>
+
+                <li>
+                    Daily withdrawal limit information:
+                    ₹10,000
+                </li>
+
+                <li>
+                    Above ₹5,000:
+                    Aadhaar OTP requirement as applicable
+                </li>
+
+                <li>
+                    Biometric / fingerprint authentication
+                    as applicable
+                </li>
+
+            </ul>
+
+            <div class="small-note">
+
+                Limits and authentication requirements
+                are subject to the applicable authorized
+                AEPS/payment service provider and
+                current rules.
+
+            </div>
+
+        </div>
+
+        `;
+
+    }
+
+
+    const whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(message);
+
+
+    document
+        .getElementById("selectedBox")
+        .innerHTML=`
+
+        <div class="selected">
+
+            ✅ Selected:
+            <b>
+                ${escapeHTML(option)}
+            </b>
+
+            <br>
+
+            <small style="color:#888">
+                ${escapeHTML(service)}
+            </small>
+
+        </div>
+
+        ${special}
+
+        <a
+            class="whatsapp-btn"
+            href="${whatsappURL}"
+            target="_blank">
+
+            💬 Continue with WhatsApp Chat
+
+        </a>
+
+        `;
+
+}
+
+
+/* =====================================================
+   CLOSE MODAL
+===================================================== */
+
+function closeModal(){
+
+    document
+        .getElementById("serviceModal")
+        .classList.remove("show");
+
+    document.body.style.overflow="";
+
+}
+
+
+/* =====================================================
+   OUTSIDE MODAL CLICK
+===================================================== */
+
+function outsideClose(event){
+
+    if(
+        event.target.id ===
+        "serviceModal"
+    ){
+
+        closeModal();
+
+    }
+
+}
+
+
+/* =====================================================
+   ESCAPE
+===================================================== */
+
+document.addEventListener(
+"keydown",
+event=>{
+
+    if(event.key==="Escape"){
+
+        closeModal();
+
+    }
+
+});
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+const searchInput =
+    document.getElementById("serviceSearch");
+
+
+searchInput.addEventListener(
+"input",
+function(){
+
+    const value =
+        this.value
+        .toLowerCase()
+        .trim();
+
+
+    const cards =
+        document.querySelectorAll(".service-card");
+
+
+    cards.forEach(card=>{
+
+        const text =
+            (
+                card.innerText +
+                " " +
+                card.dataset.search
+            ).toLowerCase();
+
+
+        if(text.includes(value)){
+
+            card.style.display="block";
+
+        }else{
+
+            card.style.display="none";
+
+        }
+
+    });
+
+});
+
+
+/* =====================================================
+   POPULAR SEARCH
+===================================================== */
+
+function searchService(value){
+
+    searchInput.value=value;
+
+    searchInput.dispatchEvent(
+        new Event("input")
+    );
+
+    document
+        .getElementById("services")
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+
+}
+
+
+/* =====================================================
+   ESCAPE HTML
+===================================================== */
+
+function escapeHTML(text){
+
+    return String(text)
+        .replace(/&/g,"&amp;")
+        .replace(/</g,"&lt;")
+        .replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;")
+        .replace(/'/g,"&#039;");
+
+}
+
+</script>
+
+</body>
+</html>
